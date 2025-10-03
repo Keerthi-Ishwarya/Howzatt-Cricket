@@ -1,0 +1,80 @@
+body {
+    background-image: url("images/scr.png");
+    background-size: cover;
+    background-position: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    margin: 0;
+    padding: 20px;
+}
+
+button {
+    background-color: darkred;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+button:hover {
+    background-color: crimson;
+}
+
+h2, h3 {
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.75);
+    color: #000;
+    margin-top: 30px;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: rgba(255, 255, 255, 0.85);
+    color: black;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: center;
+    border-bottom: 1px solid #ccc;
+}
+
+th {
+    background-color: rgba(18, 148, 111, 0.85);
+    color: white;
+    font-weight: bold;
+}
+
+tbody tr:nth-child(even) {
+    background-color: rgba(220, 220, 220, 0.5);
+}
+
+tbody tr:hover {
+    background-color: rgba(173, 216, 230, 0.6);
+}
+.scorecardcontainer {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.teamscorecard {
+    flex: 1 1 45%;
+    max-width: 600px;
+}
+.batbow{
+    background-color:darkslategrey;
+    color: white;
+
+}

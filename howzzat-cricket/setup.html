@@ -1,0 +1,42 @@
+<html>
+  <head>
+    <title>cricket score keeper</title>
+    <link rel="stylesheet" href="setup.css" />
+    <script src="score.js" defer></script>
+  </head>
+  <body class="back">
+    <form>
+      <div class="part">
+        <p class="te">
+          <b>TEAM 1:</b>
+          <input type="text" id="team1name" name="team1name" />
+        </p>
+        <p id="vs">vs</p>
+        <p class="te">
+          <b>TEAM 2:</b>
+          <input type="text" id="team2name" name="team2name" />
+        </p>
+      </div>
+      <p class="to">
+        <b>Overs:</b>
+        <input type="number" id="overs" name="overs" min="0" required/>
+      </p>
+      <p>
+        <b class="t">Toss Winner:</b>
+        <select class="dropdown" id="tosswinner">
+          <option value="Team 1">Team 1</option>
+          <option value="Team 2">Team 2</option>
+        </select>
+      </p>
+      <p>
+        <b class="t">Toss Decision:</b>
+        <select class="dropdown" id="tossdecision">
+          <option value="Bat">Bat</option>
+          <option value="Bowl">Bowl</option>
+        </select>
+      </p>
+
+      <button type="button" onclick="save()">start match</button>
+    </form>
+  </body>
+</html>

@@ -1,0 +1,108 @@
+body{
+    background-image: url("images/stadium.png");
+    background-size: cover;
+
+}
+#display{
+    color: white;
+}
+.outer{
+    background:rgba(255,255,255,0.6);
+    padding-left:40px;
+    padding-right:40px;
+    padding-bottom:40px;
+    margin-left: 400px;
+    margin-right: 400px;
+    margin-top:100px;
+    border-radius:18px;
+    
+
+
+}
+
+
+
+
+
+#live{
+    background-color: red;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display:inline-block;
+    padding: 10px;
+    color: white;
+    border-radius:18px;
+    border-color: white;
+    box-shadow:darkred;
+    ;
+    
+    
+}
+td{
+    text-align:center;
+    vertical-align:middle;
+    background-color:rgba(12, 37, 30, 0.3);
+    font-size: 18px;
+    
+    
+}
+
+
+.bh{
+    text-align:center;
+    vertical-align:middle;
+    padding:10px;
+    background-color:rgba(255, 255, 255, 0.75);
+    font-size: 18px;
+    padding-right: 55px;
+    
+}
+.runv{
+    text-align:center;
+    vertical-align:middle;
+    padding:10px;
+    background-color:rgba(255, 255, 255, 0.75);
+    font-size: 18px;
+    padding-right: 55px;
+}
+.Bh2{
+    text-align:center;
+    vertical-align:middle;
+    padding:10px;
+    background-color:rgba(255, 255, 255, 0.75);
+    font-size: 18px;
+    padding-right: 33px;
+}
+
+table{
+    border-collapse:collapse ;
+    justify-content: center;
+    text-align: center;
+    margin:auto;
+}
+.outbuttons{
+    display:block;
+    margin-left:440px;
+}
+
+.buttons{
+    margin-left: 440px;
+    padding-bottom: 10px;
+}
+.htab{
+    background-color: rgba(12, 37, 30);
+    color: white;
+}
+#teamheading{
+    background-color: rgba(12, 37, 30);
+    border-radius: 5px;
+    margin-left: 350px;
+    margin-right: 350px;
+}
+
+    
+.outbuttons button:hover {
+    background-color: #c82333;
+    transform: scale(1.05);
+}
+
+

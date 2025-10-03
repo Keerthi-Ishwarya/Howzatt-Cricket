@@ -1,0 +1,52 @@
+body{
+    text-align: center;
+    background-image:url('images/back.png');
+    background-size:cover;
+    justify-content: center; 
+    align-items: center; 
+    display:flex;
+    
+        }
+       
+        #vs{
+            font-size:60px;
+            font-style:oblique;
+            color:antiquewhite;
+            
+        }
+        .te{
+            color:indianred;
+            font-size:40px;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+       
+        input{
+            background-color:lightgoldenrodyellow;
+        }
+        .dropdown{
+            background-color:bisque;
+            font-size:20px;
+        }
+        .t{
+            color:black;
+            font-size:30px;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        .to{
+            color: indianred;
+            font-size:30px;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        
+        button{
+            border-radius:12px;
+            background-color: darkseagreen;
+            font-size:20px;
+            border-width:5px;
+            border-color: cadetblue;
+            color:black;
+        }
+        .part{
+            border-width:50px;
+        }
+        

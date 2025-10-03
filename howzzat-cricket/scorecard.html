@@ -1,0 +1,87 @@
+<html>
+    <head>
+        <script src="score.js" defer></script>
+        <link rel="stylesheet" href="score.css" />
+        
+        <title>Scorecard</title>
+    </head>
+    <body>
+        <button type="button" onclick="window.location.href='live.html';" >Go to live</button>
+        <button type="button" onclick="window.location.href='summary.html';">Summary</button>
+        <div class="scorecardcontainer">
+            <div class="teamscorecard">   
+        <h2 id="team1-name"></h2>
+        
+        <table>
+            <thead>
+                <tr ><th colspan="6" class="batbow" id="team1battext">Batting Scorecard</th></tr>
+                <tr>
+                    <th>Batter Name</th>
+                    <th>Runs</th>
+                    <th>Balls</th>
+                    <th>4s</th>
+                    <th>6s</th>
+                    <th>SR</th>
+                </tr>
+            </thead>
+            <tbody id="team1battertable"></tbody>
+        
+        
+        
+        
+            <thead>
+                <tr><th class="batbow" colspan="6" id="team1bowtext">Bowling Scorecard</th></tr>
+                <tr>
+                    <th>Bowler Name</th>
+                    <th>Overs</th>
+                    <th>Maidens</th>
+                    <th>Runs</th>
+                    <th>Wickets</th>
+                    <th>ER</th>
+                </tr>
+            </thead>
+            <tbody id="team1bowlertable"></tbody>
+        </table>
+        </div>
+        <div class="teamscorecard">
+        <h2 id="team2-name"></h2>
+        
+        <table>
+           
+        
+        
+        
+    
+            <thead>
+                <tr><th colspan="6" class="batbow" id="team2bowtext">Bowling Scorecard</th></tr>
+                <tr>
+                    <th>Bowler Name</th>
+                    <th>Overs</th>
+                    <th>Maidens</th>
+                    <th>Runs</th>
+                    <th>Wickets</th>
+                    <th>ER</th>
+                </tr>
+            </thead>
+            <tbody id="team2bowlertable"></tbody>
+            <thead>
+                <tr ><th colspan="6" class="batbow" id="team2battext">Batting Scorecard</th></tr>
+                <tr>
+                    <th>Batter Name</th>
+                    <th>Runs</th>
+                    <th>Balls</th>
+                    <th>4s</th>
+                    <th>6s</th>
+                    <th>SR</th>
+                </tr>
+            </thead>
+            <tbody id="team2battertable"></tbody>
+        </table>
+        </div>
+    </div>
+   
+
+    </body>
+    </html>
+
+    
